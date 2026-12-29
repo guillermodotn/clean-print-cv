@@ -202,7 +202,7 @@
     #for proj in projects {
       block(width: 100%, inset: (left: 2pt, bottom: 3pt))[
         #grid(
-          columns: (auto, 1fr),
+          columns: (1fr, auto),
           align: (left, right),
           text(size: body-size, weight: "bold", fill: body-color)[#proj.name],
           text(size: small-size, fill: muted, style: "italic")[#proj.url],
