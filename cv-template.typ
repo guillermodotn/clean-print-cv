@@ -276,6 +276,7 @@
       #grid(
         columns: (1fr,) * calc.min(languages.len(), 3),
         column-gutter: 16pt,
+        row-gutter: 8pt,
         ..languages.map(lang => {
           let filled = lang.dots
           let empty = 5 - lang.dots
